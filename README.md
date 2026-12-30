@@ -2,6 +2,9 @@
 
 A custom, low-cost quadcopter controlled by hand and forearm orientation via a wearable wireless controller. Designed, wired, coded, and CAD-modeled from scratch as part of my engineering portfolio.
 
+Demo Video: https://youtu.be/A6qYMXTllEw
+
+
 ## Current Status
 - **Working:** ESP-NOW wireless communication between the wearable controller (ESP32) and the drone (ESP32-C3); MPU6050 IMU reading with a custom complementary filter for stable roll/pitch tracking; all 4 brushed motor channels driven via PWM through custom AO3400 MOSFET + flyback diode stages; arming logic and dynamic motor-speed response to both hand tilt and drone tilt.
 - **In Progress:** Final power delivery tuning (1S LiPo connector/battery optimization and moving from breadboard/perfboard testing to a permanent flight layout) to achieve stable, sustained hover.
